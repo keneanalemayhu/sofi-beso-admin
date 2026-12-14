@@ -34,3 +34,11 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Docker (Coolify)
+
+`Dockerfile` builds a self-contained Next.js server (standalone output) on
+port 3001. `NEXT_PUBLIC_*` are baked in at build time, so in Coolify add
+them as environment variables marked **Build Variable**:
+`NEXT_PUBLIC_API_BASE_URL` (required) and `NEXT_PUBLIC_USE_MOCK_DATA`.
+`deploy/update.sh` (PM2) works as before.
